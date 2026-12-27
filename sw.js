@@ -1,3 +1,3 @@
-// v9-manual-sync
+// v10
 self.addEventListener("install",()=>self.skipWaiting());
 self.addEventListener("activate",e=>e.waitUntil(clients.claim()));
